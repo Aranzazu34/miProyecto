@@ -1,1 +1,7 @@
 Incluimos una primera línea de texto.
+
+Notas del equipo:
+
+- Equipo Alpha:  54 puntos
+- Equipo Beta:   83 puntos
+- Equipo Gamma:  36 puntos
