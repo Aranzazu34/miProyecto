@@ -5,3 +5,7 @@ Notas del equipo:
 - Equipo Alpha:  54 puntos
 - Equipo Beta:   83 puntos
 - Equipo Gamma:  36 puntos
+
+Ahora vamos a proseguir con:  Cambia nuevamente a la rama main, En main, añade una sección distinta en notas.txt, por ejemplo 
+sobre notas del equipo, y haz un nuevo commit.
+
